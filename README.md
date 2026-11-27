@@ -30,9 +30,6 @@
 <h2 align="center">📊 GitHub Stats</h2>
  
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=markiian-kmet&show_icons=true&count_private=true&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Markiian's GitHub stats" />
-</p>
-<p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=markiian-kmet&theme=tokyonight&hide_border=true&background=0D1117" alt="Markiian's GitHub streak" />
 </p>
 <h2 align="center">🤝 Let's Connect</h2>
