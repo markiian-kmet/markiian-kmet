@@ -3,7 +3,6 @@
 </div>
 <p align="center">
   <img src="https://img.shields.io/badge/Based%20in-Krak%C3%B3w%2C%20Poland-DC143C?style=flat-square" alt="Location" />
-  <img src="https://img.shields.io/badge/Experience-3%2B%20years-4169E1?style=flat-square" alt="Experience" />
   <img src="https://img.shields.io/badge/Focus-Full--Stack%20%2B%20AI-47A248?style=flat-square" alt="Focus" />
 </p>
 <p align="center">Full-stack developer working with TypeScript, Node.js and React.</p>
